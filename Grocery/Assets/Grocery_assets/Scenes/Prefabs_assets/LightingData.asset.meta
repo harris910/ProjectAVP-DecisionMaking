@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 112a2901672fc8743963f58bf12f8ffe
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 203239
+  packageName: Grocery store
+  packageVersion: 1.0
+  assetPath: Assets/Grocery_assets/Scenes/Prefabs_assets/LightingData.asset
+  uploadId: 453452

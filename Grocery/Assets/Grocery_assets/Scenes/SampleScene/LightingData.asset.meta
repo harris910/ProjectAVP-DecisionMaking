@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e8f3f42d884bcf743b737a27365d2fc3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 203239
+  packageName: Grocery store
+  packageVersion: 1.0
+  assetPath: Assets/Grocery_assets/Scenes/SampleScene/LightingData.asset
+  uploadId: 453452

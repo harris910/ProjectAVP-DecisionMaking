@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 26d8a02f58f88a3428a65346557d89b3
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 203239
+  packageName: Grocery store
+  packageVersion: 1.0
+  assetPath: Assets/Grocery_assets/Prefabs/Food_product_32.prefab
+  uploadId: 453452
