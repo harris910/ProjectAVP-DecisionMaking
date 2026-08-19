@@ -19,6 +19,10 @@
 *.blend1
 *.blend1.meta
 /AppleVision/Libraries/
+._*
+.DS_Store
+.AppleDouble
+.LSOverride
 
 # MemoryCaptures can get excessive in size.
 # They also could contain extremely sensitive data
