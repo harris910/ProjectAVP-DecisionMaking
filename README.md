@@ -8,6 +8,10 @@ The **Analysis and Plots Python Notebook** contains all Python code used to perf
 
 This includes code for processing the collected data, computing evaluation metrics, analyzing reconstructed gaze, and generating the figures and visualizations used in the paper.
 
+## attacker_reconstructed_gaze_error
+
+The **attacker_reconstructed_gaze_error** directory contains files from three evaluation runs performed by the attacker to compute the reconstructed gaze error.
+
 ## all_participants_gaze_mapped_data
 
 The **all_participants_gaze_mapped_data** directory contains the collider-based gaze-mapping files for all participants.
