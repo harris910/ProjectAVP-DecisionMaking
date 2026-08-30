@@ -2013,6 +2013,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SphereGridFollower
   stayDuration: 10
   loop: 1
+  positions:
+  - {x: -0.3, y: 0.15, z: 1.04}
+  - {x: 0, y: 0, z: 1.04}
+  - {x: 0.4, y: -0.05, z: 1.04}
+  - {x: -0.2, y: -0.15, z: 1.04}
+  - {x: 0.1, y: -0.2, z: 1.04}
 --- !u!135 &271618832
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -2381,96 +2387,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 308700683}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1001 &311386640
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1524673621}
-    m_Modifications:
-    - target: {fileID: 100000, guid: 9b25e71fd5b7ac6469539d930c6dc2e6, type: 3}
-      propertyPath: m_Name
-      value: Vehicle_Ambulance
-      objectReference: {fileID: 0}
-    - target: {fileID: 100000, guid: 9b25e71fd5b7ac6469539d930c6dc2e6, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 9b25e71fd5b7ac6469539d930c6dc2e6, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 6.45
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 9b25e71fd5b7ac6469539d930c6dc2e6, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 56.62001
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 9b25e71fd5b7ac6469539d930c6dc2e6, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 9.429993
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 9b25e71fd5b7ac6469539d930c6dc2e6, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 9b25e71fd5b7ac6469539d930c6dc2e6, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 9b25e71fd5b7ac6469539d930c6dc2e6, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 9b25e71fd5b7ac6469539d930c6dc2e6, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 9b25e71fd5b7ac6469539d930c6dc2e6, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 9b25e71fd5b7ac6469539d930c6dc2e6, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: -180
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 9b25e71fd5b7ac6469539d930c6dc2e6, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 100000, guid: 9b25e71fd5b7ac6469539d930c6dc2e6, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 311386642}
-  m_SourcePrefab: {fileID: 100100000, guid: 9b25e71fd5b7ac6469539d930c6dc2e6, type: 3}
---- !u!1 &311386641 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 100000, guid: 9b25e71fd5b7ac6469539d930c6dc2e6, type: 3}
-  m_PrefabInstance: {fileID: 311386640}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &311386642
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 311386641}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 185c79054f45b984dbc1445b77b5ddb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VehicleLoopMovement
-  startPos: {x: 3.2, y: 0, z: -46.21}
-  endZ: 58.4
-  speed: 10
-  rotationDuration: 1
---- !u!4 &311386645 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 400000, guid: 9b25e71fd5b7ac6469539d930c6dc2e6, type: 3}
-  m_PrefabInstance: {fileID: 311386640}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &317356881
 GameObject:
   m_ObjectHideFlags: 0
@@ -2634,10 +2550,10 @@ MonoBehaviour:
   startDelay: 5
   angleThreshold: 0.5
   sphereSize: 0.05
-  framesBeforePeak: 6
-  autoSaveInterval: 30
+  sphereMaterial: {fileID: 0}
   framesBeforePeakX: 5
   framesBeforePeakY: 1
+  autoSaveInterval: 30
 --- !u!1 &323924203
 GameObject:
   m_ObjectHideFlags: 0
@@ -4959,6 +4875,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SphereGridFollower
   stayDuration: 10
   loop: 1
+  positions:
+  - {x: -0.3, y: 0.15, z: 1.04}
+  - {x: 0, y: 0, z: 1.04}
+  - {x: 0.4, y: -0.05, z: 1.04}
+  - {x: -0.2, y: -0.15, z: 1.04}
+  - {x: 0.1, y: -0.2, z: 1.04}
 --- !u!135 &478776880
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -5666,6 +5588,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SphereGridFollower
   stayDuration: 10
   loop: 1
+  positions:
+  - {x: -0.3, y: 0.15, z: 1.04}
+  - {x: 0, y: 0, z: 1.04}
+  - {x: 0.4, y: -0.05, z: 1.04}
+  - {x: -0.2, y: -0.15, z: 1.04}
+  - {x: 0.1, y: -0.2, z: 1.04}
 --- !u!135 &663584738
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -8683,6 +8611,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SphereGridFollower
   stayDuration: 10
   loop: 1
+  positions:
+  - {x: -0.3, y: 0.15, z: 1.04}
+  - {x: 0, y: 0, z: 1.04}
+  - {x: 0.4, y: -0.05, z: 1.04}
+  - {x: -0.2, y: -0.15, z: 1.04}
+  - {x: 0.1, y: -0.2, z: 1.04}
 --- !u!1 &1123586522 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5604994656704893203, guid: 57ac71e7d11264c22be42556fcf76437, type: 3}
@@ -25947,7 +25881,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 339103062}
-  - {fileID: 311386645}
   - {fileID: 1792627391}
   - {fileID: 2052277190}
   - {fileID: 321099212}
